@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
@@ -31,9 +29,6 @@ Buildroot or Yocto Repository will be hosted at [TBD]
 ApplicationX code will be hosted in in a repository at [TBD]
 
 We request X additional repositories for application Y and Z.
-
-# Group overview
-TBD: Fill in this section for group projects, delete it for individual projects
 
 Team project members:
 TBD: list members. List high level role in the project for each member
