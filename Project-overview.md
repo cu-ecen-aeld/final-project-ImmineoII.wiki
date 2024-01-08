@@ -1,7 +1,8 @@
 # Overview
 This project aim to create a custom Linux image for Raspberry Pi 4 model B running a software that infer human presence inside the house using bluetooth and then publish the status to a MQTT broker.
 
-![final-project](https://github.com/cu-ecen-aeld/final-project-ImmineoII/assets/94847314/8265a8c5-d532-4aed-8a85-f364d9908fcf)
+![structure](https://github.com/cu-ecen-aeld/final-project-ImmineoII/assets/94847314/f36f0b5e-820d-4e0e-bced-2f5840180a87)
+
 
 The app will leverage on a previously known Bluetooth MAC address to make an inquiry, if someone anwers a human presence inside the house is asserted, given the relatively low range of the bluetooth the inquired device have to be at least near the home to receive the inquire.
 For smart home automation this should be enought to trigger some actions such as:
