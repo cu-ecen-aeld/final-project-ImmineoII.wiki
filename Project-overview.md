@@ -24,7 +24,7 @@ WiFi and Bluetooth packages will be explored.
 
 # Source code organization
 
-The used repositories are the following:
+The used repositories are the followings:
 * [Yocto Poky](https://git.yoctoproject.org/poky)
 * [meta-openembedded](git.openembedded.org/meta-openembedded)
 * [meta-raspberry](https://git.yoctoproject.org/meta-raspberrypi)
