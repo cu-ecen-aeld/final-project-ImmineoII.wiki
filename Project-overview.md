@@ -7,7 +7,7 @@ For smart home automation this should be enought to trigger some actions such as
 * switch off light to avoid waste
 * whatever you want to do that need a presence or no presence 
 
-In the dimostration i will use my smartphone bluetooth to detect if I am at home or not, of course this approach is not a totally safe approach for human presence detection, some corner case can happen such as:
+In the demo i will use my smartphone bluetooth to detect if I am at home or not, of course this approach is not a totally safe approach for human presence detection, some corner case can happen such as:
 * device bluetooth is off
 * moving near the max bluetooh range can lead to spurious signal
 * detection is not within the house border but within bluetooth range
