@@ -44,4 +44,4 @@ The used repositories are the followings:
 * [final-project-container](https://github.com/ImmineoII/final-project-ImmineoII)
 
 # Schedule page
-[Project schedule](https://github.com/users/ImmineoII/projects/4/settings)
+* [Project schedule](https://github.com/users/ImmineoII/projects/4)
