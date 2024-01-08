@@ -1,6 +1,17 @@
 # Overview
 This project aim to create a custom Linux image for Raspberry Pi 4 model B running a software that infer human presence inside the house using bluetooth and then publish the status to a MQTT broker.
 
+The app will leverage on a previously known Bluetooth MAC address to make an inquiry, if someone anwers a human presence inside the house is asserted, given the relatively low range of the bluetooth the inquired device have to be at least near the home to receive the inquire.
+For smart home automation this should be enought to trigger some actions such as:
+* arm/disarm alarm
+* switch off light to avoid waste
+* whatever you want to do that need a presence or no presence 
+
+In the dimostration i will use my smartphone bluetooth to detect if I am at home or not, of course this approach is not a totally safe approach for human presence detection, some corner case can happen such as:
+* device bluetooth is off
+* moving near the max bluetooh range can lead to spurious signal
+* detection is not within the house border but within bluetooth range
+
 # Target build system
 To build the custom linux image for the project will be used Yocto.
 
