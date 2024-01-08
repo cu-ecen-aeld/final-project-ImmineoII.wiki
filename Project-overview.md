@@ -30,7 +30,7 @@ For application development will be included in the image the following librarie
 I will use all the Yocto material proposed during the course and the application structure will be the same as the one used in the asdcharsocket assignments, so it will be multithread and daemonizable.
 
 # New content
-If needed Kernel and DTB will be customized for the porpouse.
+If needed uboot, kernel and/or DTB will be customized for the porpouse.
 WiFi and Bluetooth packages will be explored.
 
 # Source code organization
