@@ -44,4 +44,4 @@ The used repositories are the followings:
 * [final-project-container](https://github.com/ImmineoII/final-project-ImmineoII)
 
 # Schedule page
-TBD: Include link to shared schedule wiki page below.
+[Project schedule](https://github.com/users/ImmineoII/projects/4/settings)
