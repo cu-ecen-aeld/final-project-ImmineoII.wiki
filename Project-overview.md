@@ -16,19 +16,21 @@ For application development will be included in the image the following librarie
 * MQTT
 
 # Previously discussed content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+I will use all the Yocto material proposed during the course and the application structure will be the same as the one used in the asdcharsocket assignments, so it will be multithread and daemonizable.
 
 # New content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+If needed Kernel and DTB will be customized for the porpouse.
+WiFi and Bluetooth packages will be explored.
 
 # Source code organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+The used repositories are the following:
+* [Yocto Poky](https://git.yoctoproject.org/poky)
+* [meta-openembedded](git.openembedded.org/meta-openembedded)
+* [meta-raspberry](https://git.yoctoproject.org/meta-raspberrypi)
+* [meta-immineo](https://github.com/ImmineoII/meta-immineo)
+* [Application](https://github.com/ImmineoII/bt-human-presence)
+* [final-project-container](https://github.com/ImmineoII/final-project-ImmineoII)
 
 # Schedule page
 TBD: Include link to shared schedule wiki page below.
