@@ -1,26 +1,21 @@
 # Overview
-This page provide's an overview of <studentname's> contribution to the AESD Final Project
+This page provide's an overview of Eric Boccati contribution to the AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
-
+See [this video](https://photos.onedrive.com/share/1B428DEDC98720E7!106683?cid=1B428DEDC98720E7&resId=1B428DEDC98720E7!106683&authkey=!AB92BazwVbgkyHo&ithint=video&e=zE0TL3)
 The video demonstrates:
 
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Hardaware used up and running with software^
+* Bluetooth device is detected
+* Messages are published through MQTT
 
-# Challenges
-My most difficult challenge when implementing this project were:
 
-* Challenge 1
-* Challenge 2
-* ...
-
-# Lessons Learned
+# Lesson learned
 The most important topics I learned from this project were:
 
-* Lesson 1
-* Lesson 2
-* ...
+* debug on a remote device
+* integration of the software in a custom OS
+* MQTT protocol
+
+
 
